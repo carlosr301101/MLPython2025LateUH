@@ -1,7 +1,9 @@
 import math
 from graphviz import Digraph
 
-
+from time import time
+time_start = time()
+time_end = time()
 class Value:
     
     def __init__(self, data, _children=(), _op='', label=''):
